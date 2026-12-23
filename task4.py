@@ -1,0 +1,16 @@
+a="navya"
+b=88
+c=45.45
+d=True
+e=[10,20,30,40]
+f=(10,"Navya",88,45.12)
+g={"Name":"Navya","pin-no":88,"age":18,"marks":98.75}
+h={10,20,30,40}
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+print(type(f))
+print(type(g))
+print(type(h))
